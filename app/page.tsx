@@ -100,9 +100,9 @@ export default function CameraConfigurator() {
     pool: {
       name: "Pool Area",
       zones: [
-        { id: "pool-deck1", name: "Pool Deck North", existing: false, cameraType: "outdoor", cableType: "ethernet", needsElectrical: true, needsAP: true },
-        { id: "pool-deck2", name: "Pool Deck South", existing: false, cameraType: "outdoor", cableType: "ethernet", needsElectrical: true, needsAP: true },
-        { id: "pool-entry", name: "Pool Entry Gate", existing: false, cameraType: "outdoor", cableType: "ethernet", needsElectrical: true }
+        { id: "pool-corner1", name: "Pool Corner North", existing: false, cameraType: "indoor", cableType: "ethernet", needsElectrical: true, needsAP: true },
+        { id: "pool-corner2", name: "Pool Corner South", existing: false, cameraType: "indoor", cableType: "ethernet", needsElectrical: true, needsAP: true },
+        { id: "pool-door", name: "Pool Door Entry", existing: false, cameraType: "indoor", cableType: "ethernet", needsElectrical: true }
       ]
     },
     handballCourt: {
